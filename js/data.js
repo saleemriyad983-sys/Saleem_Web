@@ -243,18 +243,27 @@ window.SITE_DATA = {
         source: "https://github.com/saleemriyad983-sys/-",
       },
     },
-    {
+{
       id: "project-03",
       category: "web",
-      title: { en: "Project 03", ar: "المشروع 03" },
-      description: { en: "Short project description", ar: "وصف مختصر للمشروع" },
-      details: {
-        en: "Full project details: goals, your role, challenges, results.",
-        ar: "تفاصيل المشروع: الأهداف، دورك، التحديات، النتائج.",
+      title: {
+        en: "BrightSmile Dental — Dental Clinic Website",
+        ar: "برايت سمايل لطب الأسنان — موقع عيادة أسنان",
       },
-      tech: ["Vue.js", "Bootstrap"],
-      image: "",
-      links: { demo: "", source: "" },
+      description: {
+        en: "Responsive dental clinic landing page featuring services, patient testimonials, FAQ accordion, and appointment booking sections.",
+        ar: "صفحة هبوط متجاوبة لعيادة أسنان تضم الأقسام العلاجية، آراء المرضى، الأسئلة الشائعة، وقسم حجز المواعيد.",
+      },
+      details: {
+        en: "Built a clean, modern dental clinic website showcasing general, cosmetic, restorative, orthodontic, pediatric, and emergency dental services alongside patient stories, interactive FAQs, and appointment scheduling flows.",
+        ar: "تصميم وتطوير واجهة موقع لعيادة أسنان تعرض خدمات طب الأسنان العام والتجميلي والترميمي وتقويم الأسنان وعلاج الأطفال والحالات الطارئة، مع آراء المرضى وأسئلة شائعة وتجربة حجز مواعيد واضحة.",
+      },
+      tech: ["HTML5", "CSS3", "JavaScript", "Webflow"],
+      image: "https://cdn.prod.website-files.com/6a4a18cf92ff3dbebfc14548/6a4a1a48b673463b10b13745_454f8c08-db22-4165-a2ca-4e675b7e2fb6.avif",
+      links: {
+        demo: "https://saleemriyad983-sys.github.io/Dentistry/",
+        source: "",
+      },
     },
   ],
 
