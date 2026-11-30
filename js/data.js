@@ -205,13 +205,13 @@ window.SITE_DATA = {
     {
       id: "smilecare-dental-system",
       category: "web",
-      title: { 
-        en: "SmileCare Dental Clinic Management System", 
-        ar: "نظام إدارة عيادة سمايل كير لطب الأسنان" 
+      title: {
+        en: "SmileCare Dental Clinic Management System",
+        ar: "نظام إدارة عيادة سمايل كير لطب الأسنان",
       },
-      description: { 
-        en: "A comprehensive web-based dental clinic management system featuring patient records, appointment scheduling, and service management.", 
-        ar: "نظام إلكتروني متكامل لإدارة عيادات الأسنان يتضمن سجلات المرضى، جدولة المواعيد، وإدارة الخدمات الطبية." 
+      description: {
+        en: "A comprehensive web-based dental clinic management system featuring patient records, appointment scheduling, and service management.",
+        ar: "نظام إلكتروني متكامل لإدارة عيادات الأسنان يتضمن سجلات المرضى، جدولة المواعيد، وإدارة الخدمات الطبية.",
       },
       details: {
         en: "Developed a full-stack dental clinic management portal to streamline patient workflows, doctor appointments, and medical records. Built with PHP, MySQL, and Bootstrap 5 for a secure, responsive, and user-friendly experience.",
@@ -219,12 +219,12 @@ window.SITE_DATA = {
       },
       tech: ["PHP", "MySQL", "Bootstrap 5", "JavaScript", "HTML5", "CSS3"],
       image: "../assets/images/images.jpg",
-      links: { 
-        demo: "https://smilecare-demo.infinityfree.io/signup.php", 
-        source: "" 
+      links: {
+        demo: "https://smilecare-demo.infinityfree.io/signup.php",
+        source: "",
       },
     },
-  {
+    {
       id: "project-02",
       category: "frontend",
       title: { en: "Saleem Burger", ar: "سليم برجر" },
@@ -243,7 +243,7 @@ window.SITE_DATA = {
         source: "https://github.com/saleemriyad983-sys/-",
       },
     },
-{
+    {
       id: "project-03",
       category: "web",
       title: {
@@ -263,6 +263,28 @@ window.SITE_DATA = {
       links: {
         demo: "https://saleemriyad983-sys.github.io/Dentistry/",
         source: "",
+      },
+    },
+    {
+      id: "project-04",
+      category: "web",
+      title: {
+        en: "Smart City Management — Emergency Reporting System",
+        ar: "إدارة المدينة الذكية — نظام إدارة بلاغات الطوارئ",
+      },
+      description: {
+        en: "Multi-role emergency reporting and field operations management web system connecting citizens, emergency officers, supervisors, and administrators over MySQL.",
+        ar: "نظام ويب متكامل متعدد الأدوار لإدارة بلاغات الطوارئ والمتابعة الميدانية يربط بين المواطنين، موظفي الطوارئ، المشرف العام، ومدير النظام عبر قاعدة بيانات MySQL.",
+      },
+      details: {
+        en: "Built a full-stack emergency response and operations platform with role-based dashboards for citizens to submit and track reports, emergency officers to update field status and add notes, supervisors to filter and assign reports, and administrators to manage users, categories, and performance reports.",
+        ar: "تطوير نظام متكامل لإدارة ومتابعة بلاغات الطوارئ مدعوم بقاعدة بيانات MySQL، يضم لوحات تحكم متعددة الصلاحيات للمواطن لرفع البلاغات ومتابعتها، وموظف الطوارئ للمعالجة الميدانية، والمشرف العام للتوزيع والمراقبة، ومدير النظام لإدارة المستخدمين والتصنيفات وتقارير الأداء.",
+      },
+      tech: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
+      image: "",
+      links: {
+        demo: "",
+        source: "https://github.com/saleemriyad983-sys/Smart-City-Management",
       },
     },
   ],
@@ -325,3 +347,8 @@ window.SITE_DATA = {
     },
   ],
 };
+```[cite: 4, 5]
+
+**ملاحظات سريعة:**
+* تركت حقل `image` في `project-04` فارغاً (`""`) ليستخدم صورة الـ placeholder الافتراضية حتى تلتقط لقطة شاشة للمشروع وتضع مسار صورتها[cite: 4].
+* لاحظ أيضاً في `project-02` أن `category` مكتوبة `"frontend"` بينما قائمة `projectCategories` تحتوي على `web` و `backend` و `other`؛ إذا أردت أن يظهر تحت فلتر واضح يمكنك إبقاء الفلتر متوافقاً مع تصنيفاتك.
