@@ -281,7 +281,7 @@ window.SITE_DATA = {
         ar: "تطوير نظام متكامل لإدارة ومتابعة بلاغات الطوارئ مدعوم بقاعدة بيانات MySQL، يضم لوحات تحكم متعددة الصلاحيات للمواطن لرفع البلاغات ومتابعتها، وموظف الطوارئ للمعالجة الميدانية، والمشرف العام للتوزيع والمراقبة، ومدير النظام لإدارة المستخدمين والتصنيفات وتقارير الأداء.",
       },
       tech: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
-      image: "",
+      image: "../assets/images/download.jpg",
       links: {
         demo: "",
         source: "https://github.com/saleemriyad983-sys/Smart-City-Management",
@@ -347,8 +347,3 @@ window.SITE_DATA = {
     },
   ],
 };
-```[cite: 4, 5]
-
-**ملاحظات سريعة:**
-* تركت حقل `image` في `project-04` فارغاً (`""`) ليستخدم صورة الـ placeholder الافتراضية حتى تلتقط لقطة شاشة للمشروع وتضع مسار صورتها[cite: 4].
-* لاحظ أيضاً في `project-02` أن `category` مكتوبة `"frontend"` بينما قائمة `projectCategories` تحتوي على `web` و `backend` و `other`؛ إذا أردت أن يظهر تحت فلتر واضح يمكنك إبقاء الفلتر متوافقاً مع تصنيفاتك.
