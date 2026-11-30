@@ -265,28 +265,6 @@ window.SITE_DATA = {
         source: "",
       },
     },
-    {
-      id: "project-04",
-      category: "web",
-      title: {
-        en: "Smart City Emergency Management System",
-        ar: "نظام إدارة بلاغات الطوارئ — مدينة ذكية",
-      },
-      description: {
-        en: "Multi-role emergency reporting and operations management web system for citizens, emergency officers, supervisors, and administrators.",
-        ar: "نظام ويب متكامل متعدد الأدوار لإدارة بلاغات الطوارئ يخدم المواطنين، موظفي الطوارئ، المشرف العام، ومدير النظام.",
-      },
-      details: {
-        en: "Developed a full-stack emergency response and reporting platform backed by a MySQL database, featuring role-based dashboards for citizens to submit and track reports, officers to process field cases, supervisors to assign and monitor reports, and admins to manage users, categories, and performance reports.",
-        ar: "تطوير نظام متكامل لإدارة ومتابعة بلاغات الطوارئ مدعوم بقاعدة بيانات MySQL، يضم لوحات تحكم متعددة الصلاحيات للمواطن لرفع البلاغات ومتابعتها، وموظف الطوارئ للمعالجة الميدانية، والمشرف العام للتوزيع والمراقبة، ومدير النظام لإدارة المستخدمين والتصنيفات وتقارير الأداء.",
-      },
-      tech: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
-      image: "https://cdn.prod.website-files.com/6a4a18cf92ff3dbebfc14548/6a4a1a48b673463b10b13745_454f8c08-db22-4165-a2ca-4e675b7e2fb6.avif",
-      links: {
-        demo: "",
-        source: "",
-      },
-    },
   ],
 
   /* ---------------- Certificates ----------------
