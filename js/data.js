@@ -281,7 +281,7 @@ window.SITE_DATA = {
         ar: "تطوير نظام متكامل لإدارة ومتابعة بلاغات الطوارئ مدعوم بقاعدة بيانات MySQL، يضم لوحات تحكم متعددة الصلاحيات للمواطن لرفع البلاغات ومتابعتها، وموظف الطوارئ للمعالجة الميدانية، والمشرف العام للتوزيع والمراقبة، ومدير النظام لإدارة المستخدمين والتصنيفات وتقارير الأداء.",
       },
       tech: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
-      image: "../assets/images/download.jpg",
+      image: "assets/images/download.jpg",
       links: {
         demo: "",
         source: "https://github.com/saleemriyad983-sys/Smart-City-Management",
